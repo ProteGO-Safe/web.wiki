@@ -1,0 +1,1 @@
+When When application is running as WebView you can debug in chrome at chrome://inspect/#devices
