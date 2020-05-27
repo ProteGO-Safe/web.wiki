@@ -1,4 +1,5 @@
 - yarn build
+
 Application can be start in environments:
 
 - browser
