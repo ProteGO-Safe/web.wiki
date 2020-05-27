@@ -4,3 +4,4 @@ General
 - [Debug](https://github.com/ProteGO-Safe/web/wiki/Debug)
 
 Project documentation
+- [Project repository](https://github.com/ProteGO-Safe/web)
