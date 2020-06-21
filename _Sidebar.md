@@ -1,6 +1,6 @@
 General
 - [README](https://github.com/ProteGO-Safe/web/blob/master/README.md)
-- [Native bridge]()
+- [Native bridge](https://github.com/ProteGO-Safe/web/wiki/Native-bridge)
 
 About ProteGo
 - [Introduction](https://github.com/ProteGO-Safe/web/wiki/Introduction)
